@@ -7,8 +7,8 @@
         <docs>http://blogs.law.harvard.edu/tech/rss</docs>
         <language>en-US</language>
         <generator>Podtube CLI</generator>
-        <pubDate>Tue, 24 Nov 2026 12:33:26 +0000</pubDate>
-        <lastBuildDate>Tue, 24 Nov 2026 12:33:26 +0000</lastBuildDate>
+        <pubDate>Sun, 06 Dec 2026 23:01:56 +0000</pubDate>
+        <lastBuildDate>Sun, 06 Dec 2026 23:01:56 +0000</lastBuildDate>
         <managingEditor>webmaster@pubcrank.com</managingEditor>
         <webMaster>webmaster@pubcrank.com</webMaster>
         <image>
@@ -37,6 +37,51 @@
 
         <itunes:image href="https://www.wildwoodag.church/icons/web-app-manifest-pod.png"/>
 
+        
+        <item>
+            <title>Walking by Human Precepts</title>
+            <description>Sermon from the book of Hosea 5</description>
+            <link>https://www.wildwoodag.church/media/?episode=wildwood-podcast/walking-by-human-precepts.mp3</link>
+            <guid isPermaLink="true">https://media.wildwoodag.xyz/wildwood-podcast/walking-by-human-precepts.mp3</guid>
+            <pubDate>Sun, 06 Dec 2026 22:45:38 +0000</pubDate>
+            <author>webmaster@pubcrank.com</author>
+            <itunes:image href="https://media.wildwoodag.xyz/wildwood-podcast/walking-by-human-precepts.jpg"/>
+            <itunes:explicit>false</itunes:explicit>
+
+            <enclosure url="https://media.wildwoodag.xyz/wildwood-podcast/walking-by-human-precepts.mp3" length="32882541" type="audio/mpeg" />
+
+            <podcast:socialInteract priority="1" uri="https://www.instagram.com/wildwoodassemblycanyonlake/" protocol="instagram" accountId="@wildwoodassemblycanyonlake" accountUrl="https://www.instagram.com/wildwoodassemblycanyonlake/" />
+        </item>
+        
+        <item>
+            <title>Names of God, Part 6 - Dec 2026</title>
+            <description>Pastor Kelly finishes her series on the Names of God</description>
+            <link>https://www.wildwoodag.church/media/?episode=wildwood-podcast/names-of-god-part-6-dec-2026.mp3</link>
+            <guid isPermaLink="true">https://media.wildwoodag.xyz/wildwood-podcast/names-of-god-part-6-dec-2026.mp3</guid>
+            <pubDate>Sun, 06 Dec 2026 16:20:39 +0000</pubDate>
+            <author>webmaster@pubcrank.com</author>
+            <itunes:image href="https://media.wildwoodag.xyz/wildwood-podcast/names-of-god-part-6-dec-2026.jpg"/>
+            <itunes:explicit>false</itunes:explicit>
+
+            <enclosure url="https://media.wildwoodag.xyz/wildwood-podcast/names-of-god-part-6-dec-2026.mp3" length="41538285" type="audio/mpeg" />
+
+            <podcast:socialInteract priority="1" uri="https://www.instagram.com/wildwoodassemblycanyonlake/" protocol="instagram" accountId="@wildwoodassemblycanyonlake" accountUrl="https://www.instagram.com/wildwoodassemblycanyonlake/" />
+        </item>
+        
+        <item>
+            <title>Encouragement, Comfort, and Trust in the Lord</title>
+            <description>Pastor Mark preaches about Encouragement, Comfort, and Trust in the Lord and the Body of Christ.</description>
+            <link>https://www.wildwoodag.church/media/?episode=wildwood-podcast/encouragement-comfort-and-trust-in-the-lord.mp3</link>
+            <guid isPermaLink="true">https://media.wildwoodag.xyz/wildwood-podcast/encouragement-comfort-and-trust-in-the-lord.mp3</guid>
+            <pubDate>Sun, 06 Dec 2026 15:58:14 +0000</pubDate>
+            <author>webmaster@pubcrank.com</author>
+            <itunes:image href="https://media.wildwoodag.xyz/wildwood-podcast/encouragement-comfort-and-trust-in-the-lord.jpg"/>
+            <itunes:explicit>false</itunes:explicit>
+
+            <enclosure url="https://media.wildwoodag.xyz/wildwood-podcast/encouragement-comfort-and-trust-in-the-lord.mp3" length="32770029" type="audio/mpeg" />
+
+            <podcast:socialInteract priority="1" uri="https://www.instagram.com/wildwoodassemblycanyonlake/" protocol="instagram" accountId="@wildwoodassemblycanyonlake" accountUrl="https://www.instagram.com/wildwoodassemblycanyonlake/" />
+        </item>
         
         <item>
             <title>Giving Thanks</title>
@@ -349,51 +394,6 @@
             <itunes:explicit>false</itunes:explicit>
 
             <enclosure url="https://media.wildwoodag.xyz/wildwood-podcast/names-of-god-part-4-aug-2026.mp3" length="48034515" type="audio/mpeg" />
-
-            <podcast:socialInteract priority="1" uri="https://www.instagram.com/wildwoodassemblycanyonlake/" protocol="instagram" accountId="@wildwoodassemblycanyonlake" accountUrl="https://www.instagram.com/wildwoodassemblycanyonlake/" />
-        </item>
-        
-        <item>
-            <title>And Then - Sept 2026</title>
-            <description>Pastor Kelly preaches on the book of Joshua.</description>
-            <link>https://www.wildwoodag.church/media/?episode=wildwood-podcast/and-then-sept-2026.mp3</link>
-            <guid isPermaLink="true">https://media.wildwoodag.xyz/wildwood-podcast/and-then-sept-2026.mp3</guid>
-            <pubDate>Thu, 10 Sep 2026 00:18:35 +0000</pubDate>
-            <author>webmaster@pubcrank.com</author>
-            <itunes:image href="https://media.wildwoodag.xyz/wildwood-podcast/and-then-sept-2026.jpg"/>
-            <itunes:explicit>false</itunes:explicit>
-
-            <enclosure url="https://media.wildwoodag.xyz/wildwood-podcast/and-then-sept-2026.mp3" length="37266771" type="audio/mpeg" />
-
-            <podcast:socialInteract priority="1" uri="https://www.instagram.com/wildwoodassemblycanyonlake/" protocol="instagram" accountId="@wildwoodassemblycanyonlake" accountUrl="https://www.instagram.com/wildwoodassemblycanyonlake/" />
-        </item>
-        
-        <item>
-            <title>New Testament Survey - Part 12 - Sep 2026</title>
-            <description>Pastor Mark continues the Bible study and class on the New Testament Survey</description>
-            <link>https://www.wildwoodag.church/media/?episode=wildwood-podcast/new-testament-survey-part-12-sep-2026.mp3</link>
-            <guid isPermaLink="true">https://media.wildwoodag.xyz/wildwood-podcast/new-testament-survey-part-12-sep-2026.mp3</guid>
-            <pubDate>Thu, 03 Sep 2026 15:13:51 +0000</pubDate>
-            <author>webmaster@pubcrank.com</author>
-            <itunes:image href="https://media.wildwoodag.xyz/wildwood-podcast/new-testament-survey-part-12-sep-2026.jpg"/>
-            <itunes:explicit>false</itunes:explicit>
-
-            <enclosure url="https://media.wildwoodag.xyz/wildwood-podcast/new-testament-survey-part-12-sep-2026.mp3" length="47154771" type="audio/mpeg" />
-
-            <podcast:socialInteract priority="1" uri="https://www.instagram.com/wildwoodassemblycanyonlake/" protocol="instagram" accountId="@wildwoodassemblycanyonlake" accountUrl="https://www.instagram.com/wildwoodassemblycanyonlake/" />
-        </item>
-        
-        <item>
-            <title>Ezra Opened The Book</title>
-            <description>Pastor Mark preaches from the book of Nehemiah</description>
-            <link>https://www.wildwoodag.church/media/?episode=wildwood-podcast/ezra-opened-the-book.mp3</link>
-            <guid isPermaLink="true">https://media.wildwoodag.xyz/wildwood-podcast/ezra-opened-the-book.mp3</guid>
-            <pubDate>Wed, 02 Sep 2026 14:36:55 +0000</pubDate>
-            <author>webmaster@pubcrank.com</author>
-            <itunes:image href="https://media.wildwoodag.xyz/wildwood-podcast/ezra-opened-the-book.jpg"/>
-            <itunes:explicit>false</itunes:explicit>
-
-            <enclosure url="https://media.wildwoodag.xyz/wildwood-podcast/ezra-opened-the-book.mp3" length="30098259" type="audio/mpeg" />
 
             <podcast:socialInteract priority="1" uri="https://www.instagram.com/wildwoodassemblycanyonlake/" protocol="instagram" accountId="@wildwoodassemblycanyonlake" accountUrl="https://www.instagram.com/wildwoodassemblycanyonlake/" />
         </item>
