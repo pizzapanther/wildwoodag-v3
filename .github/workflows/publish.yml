@@ -19,8 +19,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: opt perms
-        run: chmod -R 777 /opt
+      - name: Setup pipx environment
+        run: |
+          # Define custom cacheable paths
+          PIPX_CACHE="${{ github.workspace }}/pipx_cache"
+
+          # Set environment variables for pipx
+          echo "PIPX_HOME=${PIPX_CACHE}/home" >> $GITHUB_ENV
+          echo "PIPX_BIN_DIR=${PIPX_CACHE}/bin" >> $GITHUB_ENV
+          echo "PIPX_MAN_DIR=${PIPX_CACHE}/man" >> $GITHUB_ENV
+
+          # Add bin dir to PATH so installed tools are accessible
+          echo "${PIPX_CACHE}/bin" >> $GITHUB_PATH
       - name: Install pipx
         run: python3 -m pip install pipx
       - name: Install Pubcrank
