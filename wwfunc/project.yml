@@ -15,7 +15,7 @@ packages:
           webSecure: false
           parameters: {}
           environment:
-            RUMBLE_URL: 'https://rumble.com/c/wildwoodag'
+            RUMBLE_URL: 'https://rumble.com/-livestream-api/get-data?key=vDShn2SaLO6oVxl3c8FtrSS52CHbseABhRkLVkcIcYMXeQ1JxbKflDNxt_hQRR14VuCvW4V5G81JxtDEn4ni2w'
           annotations: {}
           limits: {}
         - name: calcache
