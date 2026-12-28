@@ -7,28 +7,6 @@ packages:
       parameters: {}
       annotations: {}
       functions:
-        - name: zrelease
-          binary: false
-          main: ""
-          runtime: python:3.11
-          web: true
-          webSecure: false
-          parameters: {}
-          environment: {}
-          annotations: {}
-          limits: {}
-        - name: embedcheck
-          binary: false
-          main: ""
-          runtime: python:3.11
-          web: true
-          webSecure: false
-          parameters: {}
-          environment:
-            OAUTH_TOKEN: '${OAUTH_TOKEN}'
-            OAUTH_SECRET: '${OAUTH_SECRET}'
-          annotations: {}
-          limits: {}
         - name: rumblelive
           binary: false
           main: ""
@@ -37,13 +15,13 @@ packages:
           webSecure: false
           parameters: {}
           environment:
-            RUMBLE_URL: '${RUMBLE_URL}'
+            RUMBLE_URL: 'https://rumble.com/c/wildwoodag'
           annotations: {}
           limits: {}
         - name: calcache
           binary: false
           main: ""
-          runtime: python:3.11
+          runtime: python:3.12
           web: true
           webSecure: false
           parameters: {}

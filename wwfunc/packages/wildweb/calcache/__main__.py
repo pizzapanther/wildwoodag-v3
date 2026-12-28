@@ -1,14 +1,25 @@
 import requests
 
 from filecache import filecache
+from scrapfly import ScrapflyClient, ScrapeConfig, ScrapeApiResponse
 
 @filecache(15 * 60)
 def main():
-  resp = requests.get("https://calendar.google.com/calendar/ical/62da059a43acfa2924e50e6aaa43e3aed3728f7eda51af7d7a43f0313404e09c%40group.calendar.google.com/public/basic.ics")
+  scrapfly = ScrapflyClient(key="scp-live-c6ae48196d1f41c1a18c89336c66e933")
+  resp = scrapfly.scrape(ScrapeConfig(
+      url="https://www.churchtrac.com/ical?ui=8C8BAB8A&calendar=1",
+      unblocker=True,
+      render_js=False,
+      tags=[
+      "player","project:default"
+      ]
+  ))
+
+  # resp = requests.get("https://www.churchtrac.com/ical?ui=8C8BAB8A&calendar=1")
   return {
     "headers": {
       "Content-Type": "text/calendar"
     },
     "statusCode": 200,
-    "body": resp.text
+    "body": resp.content
   }
