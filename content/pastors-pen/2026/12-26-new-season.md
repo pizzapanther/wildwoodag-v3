@@ -3,7 +3,7 @@
   title: New Season
   draft: false
   date: 2026-12-26T00:00:00.000Z
-  image: https://www.wildwoodag.church/pimg/new-seseaon.jpg
+  image: https://www.wildwoodag.church/pimg/new-season.jpg
 }
 
 Therefore, if anyone is in Christ, he is a new creation; old things have passed away; behold, all things have become new. 2 Corinthians 5:17
