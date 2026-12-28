@@ -2,7 +2,19 @@
   title: Calendar of Events
 }
 
-<iframe src="https://www.churchtrac.com/public_calendar?ui=8C8BAB8A&calendar=1"></iframe>
+<iframe id="churchtraccal" src="https://www.churchtrac.com/public_calendar?ui=8C8BAB8A&calendar=1&view=listMonth"></iframe>
+
+<script>
+  const frame = document.querySelector('#churchtraccal');
+  frame.addEventListener('load', () => {
+    const root = frame.contentDocument.documentElement;
+    const fit = () => {
+      frame.style.height = `${Math.ceil(root.getBoundingClientRect().height)}px`;
+    };
+    fit();
+    new ResizeObserver(fit).observe(root);
+  });
+</script>
 
 <div class="article-category" style="text-align: right;">
   <a href="./month.html" class="btn">View Month</a>
