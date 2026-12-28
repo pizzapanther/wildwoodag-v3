@@ -3,7 +3,7 @@ import requests
 from filecache import filecache
 from scrapfly import ScrapflyClient, ScrapeConfig, ScrapeApiResponse
 
-@filecache(15 * 60)
+@filecache(5 * 60 * 50)
 def main():
   scrapfly = ScrapflyClient(key="scp-live-c6ae48196d1f41c1a18c89336c66e933")
   resp = scrapfly.scrape(ScrapeConfig(
