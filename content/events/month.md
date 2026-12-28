@@ -14,11 +14,8 @@
 </script>
 
 <div class="article-category">
-<br>
-<a href="webcal://calendar.google.com/calendar/ical/62da059a43acfa2924e50e6aaa43e3aed3728f7eda51af7d7a43f0313404e09c%40group.calendar.google.com/public/basic.ics">iCal Calendar Subscription Link</a>
-&nbsp; - &nbsp;
-<a href="webcal://api.called.app/rest/calendar/community/998">Special Events iCal Calendar Subscription Link</a>
-
+  <br>
+  <a href="webcal://www.churchtrac.com/ical?ui=8C8BAB8A&calendar=1">iCal Calendar Subscription Link</a>
 </div>
 
 <dialog id="dialog" class="main-article text">
