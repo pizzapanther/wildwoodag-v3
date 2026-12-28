@@ -2,6 +2,8 @@
   title: Calendar of Events
 }
 
+<iframe src="https://www.churchtrac.com/public_calendar?ui=8C8BAB8A&calendar=1"></iframe>
+
 <div class="article-category" style="text-align: right;">
   <a href="./month.html" class="btn">View Month</a>
 </div>
