@@ -30,7 +30,7 @@ function load_calendar(view) {
     initialView: view,
     eventSources: [
       {
-        url: 'https://faas-sfo3-7872a1dd.doserverless.co/api/v1/web/fn-67f34cf4-c3ed-479c-839e-2f7206029fcb/wildweb/calcache',
+        url: 'https://www.churchtrac.com/ical?ui=8C8BAB8A&calendar=1',
         format: 'ics' // important!
       }
     ],
