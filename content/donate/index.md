@@ -8,7 +8,7 @@
   }
 </style>
 <div class="col-lg-6 col-12 pastors">
-  <h4>Donate Online at Churchtrac</h4>
+  <h4>Donate Online</h4>
   <ul class="compact">
     <li>Give via credit card or bank routing</li>
     <li>One time and recurring giving</li>
@@ -16,7 +16,7 @@
   </ul>
   <p>
     <a href="https://www.wildwoodag.app/give" target="_blank">
-      <strong>Donate at ChurchTrac &raquo;</strong>
+      <strong>Donate Online &raquo;</strong>
     </a>
   </p>
   <h4 style="margin-top:30px">Donate in Person</h4>
